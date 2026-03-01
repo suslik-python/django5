@@ -1,0 +1,17 @@
+<h1>{% block company_name %}{% endblock %}</h1>
+<ul>
+    <li><a href="{% url 'main_page' %}">Главная</a></li>
+    <li><a href="{% url 'catalog_page' %}">Каталог</a></li>
+    <li><a href="{% url 'contacts_page' %}">Контакты</a></li>
+    <li><a href="{% url 'collections_page' %}">Колекции</a></li>
+</ul>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+<hr>
+<h3>Мы продаем лучшие украшения в городе</h3>
+<h4>+996 999 087 108</h4>
+<h4>+996 999 087 110</h4>
+<h6>Liu Liang Jewelry @2026</h6>
